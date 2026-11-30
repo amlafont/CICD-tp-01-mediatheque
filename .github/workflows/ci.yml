@@ -16,7 +16,7 @@ jobs:
       # Puis installer le JDK
       - uses: actions/setup-java@v6
         with:
-          distribution: Temurin
+          distribution: temurin
           java-version: 21
 
       # Enfin, lancer les tests unitaires
