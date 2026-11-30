@@ -21,4 +21,4 @@ jobs:
 
       # Enfin, lancer les tests unitaires
       - name: Tests unitaires
-        run: .\mvnw.cmd -B test
+        run: ./mvnw -B test
